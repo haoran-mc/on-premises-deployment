@@ -1,6 +1,6 @@
 
 services:
-  syslog-send:
+  syslog:
     image: haoran232/syslog-send:250121
     container_name: ran_syslog
     restart: always
